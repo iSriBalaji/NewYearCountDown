@@ -9,6 +9,17 @@ Minimal, projector-ready New Year countdown for **Bloomington, Indiana (EST / UT
 - **Cinematic Countdown & Celebration:** Escalating final-30s pulses, full-screen `10…1` countdown with shockwaves and sub-bass, followed by multi-cannon confetti, fireworks, and a celebratory fanfare.
 - **Live Name Config (`/config`):** Update displayed celebration names without reloading the projector tab.
 
+## Requirements & Tested Versions
+
+No `npm install` or external packages are required. Verified with:
+
+| Component | Tested Version | Minimum / Notes |
+| --- | --- | --- |
+| Node.js | `v22.22.3` | `v18+` (built-in `http`, `fs`, `path` only) |
+| npm | `11.16.0` | Not required (zero dependencies) |
+| Git | `2.50.1` | Any recent version |
+| Browser | Modern Chrome / Safari / Firefox | Requires Canvas 2D, Web Audio API, `Intl.DateTimeFormat` (optional: Screen Wake Lock API) |
+
 ## Quick Start
 
 ```bash
